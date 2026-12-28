@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rey Multimarcas — Catálogo Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>Rey Multimarcas</h1>
+        <span>Catálogo Digital</span>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Buscar peça ou marca..." aria-label="Buscar peça ou marca" />
+      </div>
+    </div>
+  </header>
+
+  <section class="filters">
+    <div class="filter-row" id="categoryFilters">
+      <span class="filter-label">Categoria</span>
+    </div>
+    <div class="filter-row" id="brandFilters">
+      <span class="filter-label">Marca</span>
+    </div>
+  </section>
+
+  <main>
+    <p class="results-count" id="resultsCount"></p>
+    <div class="grid" id="productGrid"></div>
+  </main>
+
+  <footer>
+    Catálogo sujeito à disponibilidade em estoque • Atendimento via WhatsApp
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">&times;</button>
+      <div class="modal-img-wrap">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <div>
+          <div class="modal-brand" id="modalBrand"></div>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <div class="modal-price" id="modalPrice"></div>
+        </div>
+        <p class="modal-desc" id="modalDesc"></p>
+
+        <div class="selector-group">
+          <label>Cor <span id="selectedColorLabel"></span></label>
+          <div class="color-options" id="colorOptions"></div>
+        </div>
+
+        <div class="selector-group">
+          <label>Tamanho <span id="selectedSizeLabel"></span></label>
+          <div class="size-options" id="sizeOptions"></div>
+        </div>
+
+        <a class="wa-btn" id="waLink" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.41 1.31-1.94 1.39-.5.08-1.14.11-1.84-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.14.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.45.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          Pedir no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
